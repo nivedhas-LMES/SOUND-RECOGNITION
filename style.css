@@ -1,0 +1,43 @@
+body {
+
+text-align: center;
+
+background: #E2E8DD;
+
+font-family: Arial;
+
+}
+
+h2 {
+
+color: blue;
+
+}
+
+p {
+
+font-size: 20px;
+
+}
+
+button {
+
+width: 150px;
+
+height: 50px;
+
+font-size: 18px;
+
+}
+
+#result_label {
+
+font-size: 28px;
+
+}
+
+#result_count {
+
+font-size: 24px;
+
+}
